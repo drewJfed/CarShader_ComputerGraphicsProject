@@ -7,10 +7,10 @@
 
 
 <script type="module">
-    import * as THREE from "./threejs/three.module.js";
-    import { OBJLoader } from "./threejs/jsm/OBJLoader.js";
-    import { MTLLoader } from "./threejs/jsm/MTLLoader.js";
-    import { OrbitControls } from "./threejs/jsm/OrbitControls.js";
+    import * as THREE from "/three.module.js";  // check these file paths
+    import { OBJLoader } from "/jsm/OBJLoader.js";
+    import { MTLLoader } from "/jsm/MTLLoader.js";
+    import { OrbitControls } from "/jsm/OrbitControls.js";
 
     async function getContent(url) {
         try {
@@ -56,7 +56,7 @@
     };
 
     const roadGeom = new THREE.PlaneGeometry(14,14);
-    const roadTexture = new THREE.TextureLoader().load('texture/roadTexture.jpg');
+    const roadTexture = new THREE.TextureLoader().load('/roadTexture.jpg');
     roadTexture.colorSpace = THREE.SRGBColorSpace;
     const roadMat = new THREE.ShaderMaterial({
         side: THREE.DoubleSide,
